@@ -74,8 +74,9 @@ alias \
 
 # terminal specific
 if [ "$TERM" = "xterm-kitty" ]; then
+    unalias ssh
+    function ssh() { kitten ssh "$@"; }
     alias \
-        ssh="kitten ssh" \
         icat="kitten icat" \
         rg="kitten hyperlinked_grep"
 fi
