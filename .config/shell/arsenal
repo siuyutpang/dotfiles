@@ -1,5 +1,13 @@
 #!/bin/sh
 
+function open() {
+    [ "$#" -gt 0 ] || set -- .
+    local target
+    for target in "$@"; do
+        (xdg-open "$target" >/dev/null 2>&1 &)
+    done
+}
+
 function add_paths() {
     local dir
     for dir in "$@"; do
