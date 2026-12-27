@@ -1,0 +1,5 @@
+.command-palette-view label,
+.command-palette-search text {
+  font-family: "Sarasa Mono SC";
+  font-size: 15pt;
+}
