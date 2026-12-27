@@ -1,8 +1,8 @@
-/*Dracula theme based on the Purple official rofi theme*/
+/* Dracula theme based on the official Rofi Purple theme. */
 
 configuration {
-    show-icons:      true;
-    display-drun:    "";
+    show-icons: true;
+    display-drun: "";
     drun-display-format: "{name} ({generic})";
     disable-history: false;
 }
@@ -21,114 +21,115 @@ configuration {
     bordercolor: @active-background;
 }
 
-#window {
+window {
     background-color: @background-color;
-    border:           3;
-    border-radius:    6;
-    border-color:     @bordercolor;
-    padding:          15;
+    border: 3;
+    border-radius: 6;
+    border-color: @bordercolor;
+    padding: 15;
 }
-#mainbox {
-    border:  0;
+
+mainbox {
+    border: 0;
     padding: 0;
 }
-#message {
-    border:       0px;
+
+message {
+    border: 0px;
     border-color: @separatorcolor;
-    padding:      1px;
+    padding: 1px;
 }
-#textbox {
+
+textbox {
     text-color: @foreground;
 }
-#listview {
-    fixed-height: 0;
-    border:       0px;
+
+listview {
+    fixed-height: true;
+    border: 0px;
     border-color: @bordercolor;
-    spacing:      2px ;
-    scrollbar:    false;
-    padding:      2px 0px 0px ;
+    spacing: 2px;
+    scrollbar: false;
+    padding: 2px 0px 0px;
 }
-#element {
-    border:  0;
-    padding: 3px ;
+
+element {
+    border: 0;
+    padding: 3px;
 }
-#element.normal.normal {
+
+element normal normal, element alternate normal {
     background-color: @background-color;
-    text-color:       @foreground;
+    text-color: @foreground;
 }
-#element.normal.urgent {
+
+element normal urgent {
     background-color: @urgent-background;
-    text-color:       @urgent-foreground;
+    text-color: @urgent-foreground;
 }
-#element.normal.active {
+
+element normal active, element alternate active {
     background-color: @active-background;
-    text-color:       @foreground;
+    text-color: @foreground;
 }
-#element.selected.normal {
+
+element selected normal, button selected {
     background-color: @selected-background;
-    text-color:       @foreground;
+    text-color: @foreground;
 }
-#element.selected.urgent {
+
+element selected urgent {
     background-color: @selected-urgent-background;
-    text-color:       @foreground;
+    text-color: @foreground;
 }
-#element.selected.active {
+
+element selected active {
     background-color: @selected-active-background;
-    text-color:       @foreground;
+    text-color: @foreground;
 }
-#element.alternate.normal {
-    background-color: @background-color;
-    text-color:       @foreground;
-}
-#element.alternate.urgent {
+
+element alternate urgent {
     background-color: @urgent-background;
-    text-color:       @foreground;
+    text-color: @foreground;
 }
-#element.alternate.active {
-    background-color: @active-background;
-    text-color:       @foreground;
+
+scrollbar {
+    width: 2px;
+    border: 0;
+    handle-width: 8px;
+    padding: 0;
 }
-#scrollbar {
-    width:        2px ;
-    border:       0;
-    handle-width: 8px ;
-    padding:      0;
-}
-#sidebar {
-    border:       2px dash 0px 0px ;
+
+sidebar {
+    border: 2px dash 0px 0px;
     border-color: @separatorcolor;
 }
-#button.selected {
-    background-color: @selected-background;
-    text-color:       @foreground;
-}
-#inputbar {
-    spacing:    0;
+
+inputbar {
+    children: [ prompt, textbox-prompt-colon, entry, case-indicator ];
+    spacing: 0;
     text-color: @foreground;
-    padding:    1px ;
+    padding: 1px;
 }
-#case-indicator {
-    spacing:    0;
-    text-color: @foreground;
-}
-#entry {
-    spacing:    0;
-    text-color: @foreground;
-    blink:      false;
-}
-#prompt {
-    spacing:    0;
+
+case-indicator, prompt {
+    spacing: 0;
     text-color: @foreground;
 }
-#inputbar {
-    children:   [ prompt,textbox-prompt-colon,entry,case-indicator ];
+
+entry {
+    spacing: 0;
+    text-color: @foreground;
+    blink: false;
 }
-#textbox-prompt-colon {
-    expand:     false;
-    str:        ">";
-    margin:     0px 0.3em 0em 0em ;
+
+textbox-prompt-colon {
+    expand: false;
+    str: ">";
+    margin: 0px 0.3em 0em 0em;
     text-color: @foreground;
 }
+
 element-text, element-icon {
     background-color: inherit;
     text-color: inherit;
