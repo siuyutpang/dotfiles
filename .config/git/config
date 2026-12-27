@@ -1,0 +1,76 @@
+[user]
+	email = siuyutpang@gmail.com
+	name = siuyutpang
+	signingkey = FFB09C721749C437
+
+[color]
+	ui = true
+
+[log]
+	date = iso
+
+[init]
+	defaultBranch = main
+
+[push]
+	default = current
+	autoSetupRemote = true
+
+[branch]
+	sort = -committerdate
+
+[rerere]
+	enabled = true
+
+[alias]
+	co = checkout
+	ci = commit
+    ca = commit --amend --no-edit
+	br = branch
+    st = status -s
+    sta = status
+	cp = cherry-pick
+	undo = reset --hard @
+    unstage = reset @ --
+	dog = log --decorate --oneline --graph
+	adog = log --all --decorate --oneline --graph
+	hist = log --pretty=format:'%h %ad | %s%d [%an]' --graph --date=short
+	last = log -1 HEAD --stat
+	cdf = clean -df
+	pr = pull --rebase
+    wc = whatchanged
+	please = push --force-with-lease
+
+[core]
+    pager = delta
+	quotepath = false
+
+[interactive]
+    diffFilter = delta --color-only
+
+[delta]
+    navigate = true
+    light = false
+    theme = Dracula
+    side-by-side = true
+    line-numbers-left-format = "│{nm:^4}│"
+    line-numbers-right-format = "│ "
+
+[merge]
+    conflictstyle = diff3
+
+[diff]
+    colorMoved = default
+
+[commit]
+	gpgsign = true
+
+[gpg]
+	program = /usr/bin/gpg
+
+[credential "https://github.com"]
+	helper =
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/usr/bin/gh auth git-credential
