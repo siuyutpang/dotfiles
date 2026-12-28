@@ -119,12 +119,7 @@ function sdh() {
 }
 
 function adh() {
-    local url="${@: -1}"
-    case "$url" in
-        *youtube*)   yt-dlp --config-locations ~/.config/yt-dlp/audio/youtube.conf "$@" ;;
-        *bilibili*)  yt-dlp --config-locations ~/.config/yt-dlp/audio/bilibili.conf "$@" ;;
-        *)           echo 'Unsupported url'; return 1 ;;
-    esac
+    yt-dlp --config-locations ~/.config/yt-dlp/audio.conf "$@"
 }
 
 function update-mirror() {
