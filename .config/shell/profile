@@ -5,8 +5,8 @@ export PATH="$PATH:$HOME/.local/bin"
 
 # default apps
 export EDITOR="nvim"
-export TERMINAL="alacritty"
-export BROWSER="google-chrome"
+export TERMINAL="kitty"
+export BROWSER="brave"
 
 # ~/ clean-up
 export XDG_CONFIG_HOME="$HOME/.config"
