@@ -38,7 +38,7 @@ export NODE_REPL_HISTORY="$XDG_DATA_HOME/node_repl_history"
 export MYSQL_HISTFILE="$XDG_DATA_HOME/mysql_history"
 
 export GTK2_RC_FILES="${XDG_CONFIG_HOME:-$HOME/.config}/gtk-2.0/gtkrc-2.0"
-export QT_QPA_PLATFORMTHEME="qt5ct"	# Have QT use gtk2 theme.
+export QT_QPA_PLATFORMTHEME="qt6ct"
 export CRYPTOGRAPHY_OPENSSL_NO_LEGACY=1
 export QT_SCALE_FACTOR=1.2
 export GROFF_NO_SGR=1
