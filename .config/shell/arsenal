@@ -23,10 +23,6 @@ function mkcd() {
     mkdir -p $@ && cd ${@:$#}
 }
 
-function mkpw() {
-    tr -dc ${2:-'[:alnum:]'} < /dev/urandom | head -c ${1:-32} && echo
-}
-
 function takegit() {
     git clone --depth 1 $@
     if (( $# == 2 )); then
@@ -87,19 +83,6 @@ function bt() {
     fi
 }
 
-function urlencode() {
-    python3 -c 'import sys, urllib.parse as parser; print(parser.quote_plus(sys.stdin.read()))'
-}
-
-function urldecode() {
-    python3 -c 'import sys, urllib.parse as parser; print(parser.unquote_plus(sys.stdin.read()))'
-}
-
-# generate random jwt secret key
-function secretkeygen() {
-    node -e "console.log(require('crypto').randomBytes(32).toString('hex'))" | tee /dev/tty | xclip -r -sel clip
-}
-
 function vdh() {
     local url="${@: -1}"
     case "$url" in
@@ -130,10 +113,6 @@ function update-mirror() {
         --latest 5 \
         --sort rate \
         --save /etc/pacman.d/mirrorlist
-}
-
-function weather-report() {
-    curl -H "Accept-Language: zh" "wttr.in/Shenzhen+Longhua?1QF"
 }
 
 # shell wrapper that provides the ability to change the current working directory when exiting Yazi
