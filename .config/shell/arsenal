@@ -165,11 +165,6 @@ function gr() {
     fi
 }
 
-# goto whatever is the forefront Finder window. reference from [https://github.com/sapegin/dotfiles]
-function cdf() {
-    cd "$(osascript -e 'tell app "Finder" to POSIX path of (insertion location as alias)')"
-}
-
 # cd to a parent directory.
 function ...() {
     local new_dir="$(explode_path | tail -n +2 | fzf --prompt 'Parents > ' --preview 'tree -a -L 1 -C --dirsfirst {}')"
