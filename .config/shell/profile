@@ -41,6 +41,8 @@ export GTK2_RC_FILES="${XDG_CONFIG_HOME:-$HOME/.config}/gtk-2.0/gtkrc-2.0"
 export QT_QPA_PLATFORMTHEME="qt6ct"
 export CRYPTOGRAPHY_OPENSSL_NO_LEGACY=1
 export QT_SCALE_FACTOR=1.2
+
+export XCURSOR_THEME=breeze_cursors
 export GROFF_NO_SGR=1
 
 # colorize man pages

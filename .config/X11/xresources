@@ -2,7 +2,7 @@
 
 *.font: Sarasa UI SC:size=13
 
-Xcursor.theme: macOS-BigSur
+Xcursor.theme: breeze_cursors
 Xcursor.size: 16
 
 Sxiv.*.background: #282a36
