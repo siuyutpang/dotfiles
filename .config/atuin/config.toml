@@ -14,7 +14,7 @@ history_filter = [
 
   # Bare editor and file-manager launches
   '^(v|vim|nvim)$',
-  '^(ranger|yazi)$',
+  '^yazi$',
 ]
 
 [logs]

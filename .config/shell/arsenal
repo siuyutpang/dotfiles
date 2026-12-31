@@ -126,16 +126,6 @@ function yy() {
 	rm -f -- "$tmp" &> /dev/null
 }
 
-function rr() {
-	local cwd
-	local tmp="$(mktemp -t "ranger-cwd.XXXXXX")"
-    ranger --choosedir="$tmp" "$@"
-	if cwd="$(cat -- "$tmp")" && [ -n "$cwd" ] && [ "$cwd" != "$PWD" ]; then
-		cd -- "$cwd"
-	fi
-	rm -f -- "$tmp" &> /dev/null
-}
-
 # goto git repo root folder
 function gr() {
     local relative_path="$(git rev-parse --show-cdup)"

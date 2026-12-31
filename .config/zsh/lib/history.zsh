@@ -6,7 +6,7 @@ HISTORY_IGNORE="(pwd|exit|proxy\
 |poweroff|reboot\
 |..|cd|cd *|builtin cd *|ll|ls|ls *\
 |d|1|2|3|4|5|6|7|8|9\
-|r|yy|z|z *|v|v *\
+|yy|z|z *|v|v *\
 |mkcd *|cdtmp\
 |cp *|mv *|rm *\
 |./*)"

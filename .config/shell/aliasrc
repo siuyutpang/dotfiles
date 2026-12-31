@@ -34,7 +34,6 @@ alias \
 
 # abbreviate long commands
 alias \
-    r="ranger" \
     cs="cowsay" \
     fl="figlet" \
     py="python" \
