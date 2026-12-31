@@ -32,7 +32,9 @@ fi
 [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/shell/environ" ] && source "${XDG_CONFIG_HOME:-$HOME/.config}/shell/environ"
 
 # Load awesome zsh plugins
-zinit ice depth=1
+# The first precmd has already run when zinit loads this plugin.
+ZVM_INIT_MODE=sourcing
+zinit ice depth=1 wait'0a' lucid
 zinit light jeffreytse/zsh-vi-mode
 
 zinit ice wait lucid atload'_zsh_autosuggest_start'
